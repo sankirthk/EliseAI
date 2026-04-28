@@ -593,6 +593,10 @@ Then restart the Next.js dev server so Better Auth picks up the new trusted orig
 
 Alternatively, download both files directly from the dashboard at `/app/sources` and import them via the Apps Script editor.
 
+### Sample Sheet
+
+A sample Google Sheet template is included in the repository as `EliseAI GTM Assessment Sheet.xlsx`. It contains the expected column structure (name, email, company, city, state, property address, and the system-owned output columns). Import it into Google Sheets to get started without building the column layout from scratch.
+
 ### Running Tests
 
 ```bash
